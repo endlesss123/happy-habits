@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Habits - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="sticky header">
+        <nav>
+            <ul class="nav menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Habit Gallery</a></li>
+                <li><a href="interactive.html">Interactive Fun</a></li>
+                <li><a href="sharing.html">Share Your Habit</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="grid-sharing">
+        <h2>Share Your Happy Habit!</h2>
+
+        <div class="text-block">
+            <p>We'd love to see your cute, happy habits! Fill out the form below.</p>
+        </div>
+
+        <div class="image-block">
+            <img src="images/habits.jpg" alt="Web Form">
+        </div>
+
+        <div class="form-block">
+            <form id="habitForm" action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec" method="POST">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="habit">Your Happy Habit:</label>
+                <textarea id="habit" name="habit" required></textarea>
+
+                <label for="mood">Mood:</label>
+                <select id="mood" name="mood">
+                    <option value="happy">Happy</option>
+                    <option value="joyful">Joyful</option>
+                    <option value="peaceful">Peaceful</option>
+                </select>
+
+                <button type="submit">Share</button>
+            </form>
+            <p id="formMessage" style="display:none;"> Thank you for sharing!</p>
+        </div>
+
+        <div class="image-block">
+            <img src="images/motivational.jpg" alt="<otivational">
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Happy Habits</p>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

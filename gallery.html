@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Habits - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="sticky header">
+        <nav>
+            <ul class="nav menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Habit Gallery</a></li>
+                <li><a href="interactive.html">Interactive Fun</a></li>
+                <li><a href="sharing.html">Share Your Habit</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="grid-gallery">
+        <h2>Habit Gallery</h2>
+        <div class="filter-buttons">
+            <button data-category="all">All</button>
+            <button data-category="morning">Morning</button>
+            <button data-category="evening">Evening</button>
+        </div>
+
+        <div class="gallery-items">
+            <div class="gallery-item" data-category="morning">
+                <img src="images/stretch.jpg" alt="Morning Stretch">
+            </div>
+        <div class="gallery-item" data-category="morning">
+            <img src="images/water.jpg" alt="Water">
+        </div>
+        <div class="gallery-item" data-category="evening">
+            <img src="images/sleep.jpg" alt="Night">
+        </div>
+
+        <div class="gallery-item" data-category="evening">
+            <img src="images/yogo.jpg" alt="Meditation">
+        </div>
+
+         <div class="gallery-item" data-category="morning">
+            <img src="images/book.jpg" alt="Reading">
+        </div>
+
+         <div class="gallery-item" data-category="evening">
+            <img src="images/writing.jpg" alt="Write">
+        </div>
+    </div>
+</main>
+
+
+    <footer>
+        <p>&copy; 2026 Happy Habits</p>
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
